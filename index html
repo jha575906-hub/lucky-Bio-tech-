@@ -1,0 +1,65 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky Bio Tech</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4fff4;color:#222}
+header{background:#087a35;color:white;text-align:center;padding:30px 10px}
+header h1{font-size:32px;margin:5px}
+nav{background:#064d27;padding:14px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none}
+section{padding:30px 20px;text-align:center}
+h2{color:#087a35}
+.plants{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.plant{background:white;padding:20px;border-radius:12px;width:220px;box-shadow:0 2px 8px #ccc}
+.contact{background:#e0f5e5}
+.btn{display:inline-block;background:#087a35;color:white;padding:13px 25px;border-radius:8px;text-decoration:none}
+footer{background:#064d27;color:white;text-align:center;padding:18px}
+</style>
+</head>
+<body>
+<header>
+<h1>LUCKY BIO TECH</h1>
+<p>Growing a Greener Future</p>
+<p>Quality Plants | Better Future</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#plants">Plants</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+<h2>Welcome to Lucky Bio Tech</h2>
+<p>Your trusted destination for quality plantation plants.</p>
+</section>
+<section id="about">
+<h2>About Our Company</h2>
+<p>Lucky Bio Tech is dedicated to plantation and providing quality plants for a greener future.</p>
+</section>
+<section id="plants">
+<h2>Our Plants</h2>
+<div class="plants">
+<div class="plant"><h3>Teak Plants</h3><p>Quality teak plantation plants.</p></div>
+<div class="plant"><h3>Mahogany</h3><p>Quality mahogany plants.</p></div>
+<div class="plant"><h3>Mango Plants</h3><p>Different varieties of mango plants.</p></div>
+<div class="plant"><h3>Coconut Plants</h3><p>Quality coconut plants.</p></div>
+<div class="plant"><h3>Dragon Fruit</h3><p>Dragon fruit plantation plants.</p></div>
+</div>
+</section>
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<p>Lucky Bio Tech</p>
+<p>Maharaj Gunj Chowk, Jamui, Bihar</p>
+<p>Mobile: 9931498939</p>
+<a class="btn" href="https://wa.me/919931498939">Contact on WhatsApp</a>
+</section>
+<footer>
+<p>© 2026 Lucky Bio Tech. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
